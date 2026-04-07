@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Maison | Intimate French-Italian Dining</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background-color: #fefaf5;
+            color: #2c2418;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Header & Navigation */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 2rem 0 1rem;
+            border-bottom: 1px solid #e5d9cf;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .est {
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            color: #8b7355;
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2c2418;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #b87c4f;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 0 4rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            color: #1e1912;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #5a4a37;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2c2418;
+            color: white;
+            padding: 0.9rem 2.2rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #b87c4f;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+            border-bottom: 1px solid #e5d9cf;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 3rem;
+            letter-spacing: -0.01em;
+            color: #1e1912;
+        }
+
+        .story-text {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #3e3324;
+            line-height: 1.6;
+        }
+
+        /* Menu Grid */
+        .menu-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .menu-card {
+            background: white;
+            padding: 1.8rem;
+            border-radius: 24px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            flex: 1;
+            min-width: 240px;
+            border: 1px solid #f0e7df;
+            transition: transform 0.2s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #b87c4f;
+            margin-bottom: 0.5rem;
+        }
+
+        .menu-card h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+
+        .menu-card p {
+            color: #6b5a48;
+            line-height: 1.4;
+        }
+
+        /* Reservation & contact */
+        .reservation-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            justify-content: space-between;
+            background: #fffaf5;
+            padding: 2.5rem;
+            border-radius: 32px;
+        }
+
+        .reservation-block {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .reservation-block h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .reservation-block p, .reservation-block a {
+            color: #3e3324;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .reservation-block a:hover {
+            color: #b87c4f;
+        }
+
+        .footer-note {
+            text-align: center;
+            padding: 2rem 0 3rem;
+            font-size: 0.85rem;
+            color: #8b7355;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            .top-bar {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .nav-links {
+                gap: 1.5rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <div class="est">Est. 2018</div>
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#reserve">Reservations</a>
+                <a href="#visit">Visit</a>
+            </div>
+        </div>
+
+        <div class="hero">
+            <h1>La Maison</h1>
+            <p>An intimate culinary experience where tradition meets artistry</p>
+            <a href="#reserve" class="btn">Reserve a Table</a>
+        </div>
+
+        <section id="story">
+            <h2 class="section-title">Our Story</h2>
+            <div class="story-text">
+                <p><strong>A Passion for Excellence</strong><br><br>
+                Nestled in the heart of the city, La Maison is a celebration of timeless flavors and refined technique. 
+                Our chef draws inspiration from classical French and Italian traditions, reimagined with seasonal, locally sourced ingredients. 
+                Every dish tells a story — of provenance, of craft, of passion.</p>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">The Menu · Signature Dishes</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="price">$42</div>
+                    <h3>Seared Scallops</h3>
+                    <p>Caramelized cauliflower purée, black truffle jus, micro herbs</p>
+                </div>
+                <div class="menu-card">
+                    <div class="price">$38</div>
+                    <h3>Truffle Tagliatelle</h3>
+                    <p>Hand-rolled pasta, aged parmesan, shaved black truffle</p>
+                </div>
+                <div class="menu-card">
+                    <div class="price">$68</div>
+                    <h3>Wagyu Tenderloin</h3>
+                    <p>Bone marrow butter, roasted shallots, red wine reduction</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reserve">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="reservation-flex">
+                <div class="reservation-block">
+                    <h3>📞 Call to Reserve</h3>
+                    <p><a href="tel:+33142608200">+33 1 42 60 82 00</a></p>
+                    <p style="margin-top: 0.5rem;">Or click the button below to book online:</p>
+                    <a href="#" class="btn" style="margin-top: 1rem; display: inline-block;">Reserve a Table</a>
+                </div>
+                <div class="reservation-block">
+                    <h3>📍 Location</h3>
+                    <p>42 Rue de Rivoli<br>Paris, France</p>
+                </div>
+                <div class="reservation-block">
+                    <h3>⏰ Hours</h3>
+                    <p>Tue – Sat: 6pm – 11pm<br>Sun – Mon: Closed</p>
+                </div>
+                <div class="reservation-block">
+                    <h3>✉️ Contact</h3>
+                    <p><a href="mailto:info@lamaison.fr">info@lamaison.fr</a></p>
+                </div>
+            </div>
+        </section>
+
+        <div class="footer-note">
+            La Maison — Where every meal becomes a memory.
+        </div>
+    </div>
+</body>
+</html>
